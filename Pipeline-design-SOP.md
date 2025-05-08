@@ -9,3 +9,4 @@ For development
 * Release pipeline versions for each of three modules when development is completed. 
 * Input validation, storing software versions, generalising to other end-users on Gadi, proper logging, data management and error/exception handling from the get go. No cutting corners there. 
 * Producing proper documentation on Github README 
+* All Nextflow processes are separate modules and the workflow is as modular as possible. No one large file with 10000 lines of code.
